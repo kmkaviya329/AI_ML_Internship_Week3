@@ -54,3 +54,22 @@ Successfully implemented Decision Tree and Random Forest classification models u
 - Evaluated classification models using performance metrics.
 - Learned to compare and visualize model performance.
 :::
+## Model Evaluation
+
+### Evaluation Metrics
+The Decision Tree and Random Forest models were evaluated using:
+
+- **Precision:** Measures the correctness of positive predictions.
+- **Recall:** Measures how many actual positive cases were identified.
+- **F1 Score:** Balances precision and recall.
+- **ROC-AUC:** Measures the ability to distinguish between classes.
+- **Confusion Matrix:** Displays correct and incorrect predictions.
+
+### Model Comparison
+Both models were compared using the above evaluation metrics and visualizations to understand their performance on the Titanic dataset.
+
+### Learning Outcomes
+- Learned how to evaluate machine learning classification models.
+- Understood Precision, Recall, F1 Score and ROC-AUC.
+- Learned to visualize and interpret confusion matrices.
+- Compared Decision Tree and Random Forest models.
