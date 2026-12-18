@@ -73,3 +73,42 @@ Both models were compared using the above evaluation metrics and visualizations 
 - Understood Precision, Recall, F1 Score and ROC-AUC.
 - Learned to visualize and interpret confusion matrices.
 - Compared Decision Tree and Random Forest models.
+
+
+## Week 3 - Linear and Logistic Regression
+
+### Objective
+To implement and evaluate Linear Regression and Logistic Regression models using the Titanic dataset.
+
+### Dataset
+- Dataset: Cleaned Titanic Dataset
+- File: `dataset/cleaned_train.csv`
+- Total Records: 891
+
+### Linear Regression
+- Target Variable: Fare
+- Algorithm: Linear Regression
+- Evaluation Metrics:
+  - MAE: 7.9672
+  - MSE: 124.9825
+  - RMSE: 11.1796
+  - R2 Score: 0.6982
+
+### Logistic Regression
+- Target Variable: Survived
+- Algorithm: Logistic Regression
+- Evaluation Metrics:
+  - Accuracy: 79.33%
+  - Precision: 76.67%
+  - Recall: 66.67%
+  - F1 Score: 71.32%
+
+### Visualizations
+- Actual vs Predicted Fare scatter plot
+- Logistic Regression confusion matrix heatmap
+
+### Notebook
+`notebooks/linear_logistic_regression.ipynb`
+
+### Conclusion
+Both Linear Regression and Logistic Regression models were successfully implemented, trained, and evaluated. The task helped demonstrate regression and classification techniques using machine learning.
